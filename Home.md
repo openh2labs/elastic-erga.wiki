@@ -8,6 +8,7 @@ Need to install elastic search server, nice tutorial here: https://bosnadev.com/
 
 ## Upcoming features
 * elastic search alerts
+* alert dashboard
 
 ## Useful links
 
