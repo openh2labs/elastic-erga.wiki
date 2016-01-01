@@ -23,5 +23,5 @@ http://www.fullstackstanley.com/read/simple-search-with-laravel-and-elasticsearc
 You only need the following cron to be added to the server the application has been deployed to.
 
 
-`* * * * * php /path_to_app/artisan schedule:run >> /dev/null 2>&1 `
+`* * * * * php /path_to_app/artisan schedule:run >> /dev/null 2>&1`
 
