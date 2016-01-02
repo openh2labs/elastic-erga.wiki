@@ -7,8 +7,13 @@ This is the home of elastic erga, an open source toolkit for elastic search.
 Need to install elastic search server;
 you can find a nice tutorial to do this here: https://bosnadev.com/2014/09/12/install-elasticsearch-on-laravel-homestead/
 
+## Current features
+* configurable elastic search host, index, document type per alert monitor setup
+* Checks an index for a particular search and will alert if a particular threshold is exceeded either as absolute number or percentage of the total results (the total is setup as a separate query).
+
 ## Upcoming features
-* elastic search alerts
+* alerts for zero results
+* email notifications
 * alert dashboard
 
 ## Useful links
