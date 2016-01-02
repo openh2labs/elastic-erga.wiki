@@ -1,6 +1,6 @@
 # Welcome to the elastic-erga wiki!
 
-This is the home of elastic erga, an open source toolkit for elastic search.
+This is the home of elastic erga, an open source toolkit for elastic search written in PHP laravel framework. The current focus is in providing a basic alerting tool based on saved searches.
 
 ## Homestead VM additional packages
 
