@@ -16,7 +16,7 @@ you can find a nice tutorial to do this here: https://bosnadev.com/2014/09/12/in
 * email notifications
 * alert dashboard
 
-## Useful links
+## Useful resources
 
 Tutorial on Laravel and elastic search
 
