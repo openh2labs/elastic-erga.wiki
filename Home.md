@@ -4,8 +4,7 @@ This is the home of elastic erga, an open source toolkit for elastic search writ
 
 ## Homestead VM additional packages
 
-Need to install elastic search server;
-you can find a nice tutorial to do this here: https://bosnadev.com/2014/09/12/install-elasticsearch-on-laravel-homestead/
+If you need to install elastic search server, you can find a nice tutorial to do this here: https://bosnadev.com/2014/09/12/install-elasticsearch-on-laravel-homestead/
 
 ## Current features
 * configurable elastic search host, index, document type per alert monitor setup
