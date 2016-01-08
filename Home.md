@@ -11,9 +11,3 @@ This is the home of elastic erga, an open source toolkit for elastic search writ
 * email notifications
 * alert dashboard
 
-## Useful resources
-
-Tutorial on Laravel and elastic search
-
-http://www.fullstackstanley.com/read/simple-search-with-laravel-and-elasticsearch
-
