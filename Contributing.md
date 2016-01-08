@@ -1,1 +1,5 @@
-The application is written in PHP utilizign the laravel framework.
+The application is written in PHP using Laravel framework.
+
+# Homestead VM additional packages
+
+If you need to install elastic search server, you can find a nice tutorial to do this here: https://bosnadev.com/2014/09/12/install-elasticsearch-on-laravel-homestead/
