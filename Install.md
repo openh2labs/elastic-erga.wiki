@@ -23,4 +23,4 @@ Check you can now see in your browser the web console
 
 You only need the following cron to be added to the server the application has been deployed to.
 
-* * * * * php /path_to_app/artisan schedule:run >> /dev/null 2>&1
+`* * * * * php /path_to_app/artisan schedule:run >> /dev/null 2>&1`
