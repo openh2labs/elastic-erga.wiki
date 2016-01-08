@@ -21,11 +21,3 @@ Tutorial on Laravel and elastic search
 
 http://www.fullstackstanley.com/read/simple-search-with-laravel-and-elasticsearch
 
-## Install 
-
-### Enable the cron for the checks
-You only need the following cron to be added to the server the application has been deployed to.
-
-
-`* * * * * php /path_to_app/artisan schedule:run >> /dev/null 2>&1`
-
