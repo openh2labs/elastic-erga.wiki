@@ -19,3 +19,8 @@ Configure your webserver to point to htdocs/public/
 
 Check you can now see in your browser the web console
 
+## Enable the cron for the checks
+
+You only need the following cron to be added to the server the application has been deployed to.
+
+* * * * * php /path_to_app/artisan schedule:run >> /dev/null 2>&1
