@@ -9,7 +9,6 @@ This is the home of elastic erga, an open source toolkit for elastic search writ
 * elastic search alerts are managed via a web interface.
 * elastic search data for the checks can be pushed to librato for dashboard building/analysis
 * email notifications for conditions monitored in place (smtp)
-* 
 
 ## Upcoming features
 * alert dashboard
