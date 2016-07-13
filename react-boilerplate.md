@@ -23,7 +23,9 @@ Whilst developing the environment has been configured to support all ECMAScript 
 ### Component Development
 Each component should have its own base folder that holds its own assets. The folder should be created in `elastic-erga/react-boilerplate/components`. Assets should include SASS & JS. 
 
+
 > Note: images have not yet been used on the project. Therefore implementation of images would require an additional config step added in the webpack config.
+
 
 When requiring data for the component Redux has been included using the best practices from [http://redux.js.org/index.html](http://redux.js.org/index.html).
 
